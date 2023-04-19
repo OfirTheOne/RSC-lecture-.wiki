@@ -1,6 +1,6 @@
 Welcome to the RSC-lecture- wiki!
 
-[Community-adoption](/Community-adoption)
+
 
 
 [Community adoption](/OfirTheOne/RSC-lecture-/wiki/Community-adoption)
