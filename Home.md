@@ -8,7 +8,7 @@
 
 [What are the limitation](/OfirTheOne/RSC-lecture/wiki/3.-What-are-the-limitation)
 
-[RSC - How dose it actually works?](/OfirTheOne/RSC-lecture/wiki/4.-RSC---How-dose-it- actually-works%3F)
+[RSC - How dose it actually works?](/OfirTheOne/RSC-lecture/wiki/4.-RSC---How-dose-it-actually-works%3F)
 
 [View an older feature and implementation with RSC](OfirTheOne/RSC-lecture/wiki/5.-View-an-older-feature-and-implementation-with-RSC)
 
